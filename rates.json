@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:43:35Z",
+  "generatedAt": "2026-12-19T13:02:28Z",
   "sources": [
     {
       "name": "VATEstimator",
@@ -9,10 +9,10 @@
       "updatedAt": "2026-11-27"
     },
     {
-      "name": "DollarCalcs",
-      "url": "https://dollarcalcs.com/api/v1/sales-tax",
-      "license": "Free to use with attribution and a link to https://dollarcalcs.com",
-      "updatedAt": "2026-07-01"
+      "name": "ReceiptEdit",
+      "url": "https://receiptedit.com/api/sales-tax",
+      "license": "Data by ReceiptEdit (https://receiptedit.com). Attribution required.",
+      "updatedAt": "2026-09-10"
     },
     {
       "name": "VATcomply / European Commission",
@@ -5863,7 +5863,7 @@
           "rate": 4.0,
           "combinedRate": 9.46,
           "notes": "State base rate. Average combined rate: 9.46%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.revenue.alabama.gov/sales-use/tax-rates/"
         },
         {
           "code": "AK",
@@ -5871,7 +5871,7 @@
           "rate": 0.0,
           "combinedRate": 1.82,
           "notes": "State base rate. Average combined rate: 1.82%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation"
         },
         {
           "code": "AZ",
@@ -5879,7 +5879,7 @@
           "rate": 5.6,
           "combinedRate": 8.54,
           "notes": "State base rate. Average combined rate: 8.54%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.azdor.gov/"
         },
         {
           "code": "AR",
@@ -5887,7 +5887,7 @@
           "rate": 6.5,
           "combinedRate": 9.48,
           "notes": "State base rate. Average combined rate: 9.48%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.dfa.arkansas.gov/"
         },
         {
           "code": "CA",
@@ -5895,7 +5895,7 @@
           "rate": 7.25,
           "combinedRate": 9.03,
           "notes": "State base rate. Average combined rate: 9.03%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm"
         },
         {
           "code": "CO",
@@ -5903,7 +5903,7 @@
           "rate": 2.9,
           "combinedRate": 7.89,
           "notes": "State base rate. Average combined rate: 7.89%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.colorado.gov/sales-tax-guide"
         },
         {
           "code": "CT",
@@ -5911,7 +5911,7 @@
           "rate": 6.35,
           "combinedRate": 6.35,
           "notes": "State base rate. Average combined rate: 6.35%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://portal.ct.gov/DRS"
         },
         {
           "code": "DE",
@@ -5919,7 +5919,7 @@
           "rate": 0.0,
           "combinedRate": 0.0,
           "notes": "State base rate. Average combined rate: 0%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://revenue.delaware.gov/"
         },
         {
           "code": "FL",
@@ -5927,7 +5927,7 @@
           "rate": 6.0,
           "combinedRate": 6.98,
           "notes": "State base rate. Average combined rate: 6.98%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://floridarevenue.com/"
         },
         {
           "code": "GA",
@@ -5935,7 +5935,7 @@
           "rate": 4.0,
           "combinedRate": 7.56,
           "notes": "State base rate. Average combined rate: 7.56%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://dor.georgia.gov/"
         },
         {
           "code": "HI",
@@ -5943,7 +5943,7 @@
           "rate": 4.0,
           "combinedRate": 4.5,
           "notes": "State base rate. Average combined rate: 4.5%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.hawaii.gov/get/"
         },
         {
           "code": "ID",
@@ -5951,7 +5951,7 @@
           "rate": 6.0,
           "combinedRate": 6.03,
           "notes": "State base rate. Average combined rate: 6.03%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.idaho.gov/"
         },
         {
           "code": "IL",
@@ -5959,7 +5959,7 @@
           "rate": 6.25,
           "combinedRate": 8.98,
           "notes": "State base rate. Average combined rate: 8.98%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.illinois.gov/research/taxrates/sales-tax-rate-machine-readable-files.html"
         },
         {
           "code": "IN",
@@ -5967,7 +5967,7 @@
           "rate": 7.0,
           "combinedRate": 7.0,
           "notes": "State base rate. Average combined rate: 7%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.in.gov/dor/"
         },
         {
           "code": "IA",
@@ -5975,7 +5975,7 @@
           "rate": 6.0,
           "combinedRate": 6.94,
           "notes": "State base rate. Average combined rate: 6.94%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://revenue.iowa.gov/"
         },
         {
           "code": "KS",
@@ -5983,7 +5983,7 @@
           "rate": 6.5,
           "combinedRate": 8.71,
           "notes": "State base rate. Average combined rate: 8.71%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.ksrevenue.gov/faqs-taxsales.html"
         },
         {
           "code": "KY",
@@ -5991,7 +5991,7 @@
           "rate": 6.0,
           "combinedRate": 6.0,
           "notes": "State base rate. Average combined rate: 6%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://revenue.ky.gov/"
         },
         {
           "code": "LA",
@@ -5999,7 +5999,7 @@
           "rate": 5.0,
           "combinedRate": 10.13,
           "notes": "State base rate. Average combined rate: 10.13%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax/what-is-the-sales-tax-rate-in-louisiana/"
         },
         {
           "code": "ME",
@@ -6007,7 +6007,7 @@
           "rate": 5.5,
           "combinedRate": 5.5,
           "notes": "State base rate. Average combined rate: 5.5%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.maine.gov/revenue/"
         },
         {
           "code": "MD",
@@ -6015,7 +6015,7 @@
           "rate": 6.0,
           "combinedRate": 6.0,
           "notes": "State base rate. Average combined rate: 6%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.marylandtaxes.gov/"
         },
         {
           "code": "MA",
@@ -6023,7 +6023,7 @@
           "rate": 6.25,
           "combinedRate": 6.25,
           "notes": "State base rate. Average combined rate: 6.25%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.mass.gov/orgs/massachusetts-department-of-revenue"
         },
         {
           "code": "MI",
@@ -6031,7 +6031,7 @@
           "rate": 6.0,
           "combinedRate": 6.0,
           "notes": "State base rate. Average combined rate: 6%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.michigan.gov/treasury"
         },
         {
           "code": "MN",
@@ -6039,7 +6039,7 @@
           "rate": 6.88,
           "combinedRate": 8.14,
           "notes": "State base rate. Average combined rate: 8.14%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.revenue.state.mn.us/guide/taxes-and-rates"
         },
         {
           "code": "MS",
@@ -6047,7 +6047,7 @@
           "rate": 7.0,
           "combinedRate": 7.06,
           "notes": "State base rate. Average combined rate: 7.06%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.dor.ms.gov/business/sales-use-tax/sales-tax-rates"
         },
         {
           "code": "MO",
@@ -6055,7 +6055,7 @@
           "rate": 4.22,
           "combinedRate": 8.44,
           "notes": "State base rate. Average combined rate: 8.44%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://dor.mo.gov/taxation/business/tax-types/sales-use/reduction-on-food.html"
         },
         {
           "code": "MT",
@@ -6063,7 +6063,7 @@
           "rate": 0.0,
           "combinedRate": 0.0,
           "notes": "State base rate. Average combined rate: 0%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://mtrevenue.gov/"
         },
         {
           "code": "NE",
@@ -6071,7 +6071,7 @@
           "rate": 5.5,
           "combinedRate": 6.98,
           "notes": "State base rate. Average combined rate: 6.98%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://revenue.nebraska.gov/"
         },
         {
           "code": "NV",
@@ -6079,7 +6079,7 @@
           "rate": 6.85,
           "combinedRate": 8.24,
           "notes": "State base rate. Average combined rate: 8.24%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.nv.gov/"
         },
         {
           "code": "NH",
@@ -6087,7 +6087,7 @@
           "rate": 0.0,
           "combinedRate": 0.0,
           "notes": "State base rate. Average combined rate: 0%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://revenue.nh.gov/"
         },
         {
           "code": "NJ",
@@ -6095,7 +6095,7 @@
           "rate": 6.62,
           "combinedRate": 6.6,
           "notes": "State base rate. Average combined rate: 6.6%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.nj.gov/treasury/taxation/businesses/salestax/index.shtml"
         },
         {
           "code": "NM",
@@ -6103,7 +6103,7 @@
           "rate": 4.88,
           "combinedRate": 7.68,
           "notes": "State base rate. Average combined rate: 7.68%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.tax.newmexico.gov/businesses/gross-receipts-overview/"
         },
         {
           "code": "NY",
@@ -6111,7 +6111,7 @@
           "rate": 4.0,
           "combinedRate": 8.54,
           "notes": "State base rate. Average combined rate: 8.54%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.ny.gov/"
         },
         {
           "code": "NC",
@@ -6119,7 +6119,7 @@
           "rate": 4.75,
           "combinedRate": 7.1,
           "notes": "State base rate. Average combined rate: 7.1%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.ncdor.gov/"
         },
         {
           "code": "ND",
@@ -6127,7 +6127,7 @@
           "rate": 5.0,
           "combinedRate": 7.09,
           "notes": "State base rate. Average combined rate: 7.09%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.nd.gov/tax/"
         },
         {
           "code": "OH",
@@ -6135,7 +6135,7 @@
           "rate": 5.75,
           "combinedRate": 7.29,
           "notes": "State base rate. Average combined rate: 7.29%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.ohio.gov/"
         },
         {
           "code": "OK",
@@ -6143,7 +6143,7 @@
           "rate": 4.5,
           "combinedRate": 9.06,
           "notes": "State base rate. Average combined rate: 9.06%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://oklahoma.gov/tax/businesses/state-sales-tax-on-food-and-food-ingredients.html"
         },
         {
           "code": "OR",
@@ -6151,7 +6151,7 @@
           "rate": 0.0,
           "combinedRate": 0.0,
           "notes": "State base rate. Average combined rate: 0%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.oregon.gov/DOR/Pages/index.aspx"
         },
         {
           "code": "PA",
@@ -6159,7 +6159,7 @@
           "rate": 6.0,
           "combinedRate": 6.34,
           "notes": "State base rate. Average combined rate: 6.34%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax"
         },
         {
           "code": "RI",
@@ -6167,7 +6167,7 @@
           "rate": 7.0,
           "combinedRate": 7.0,
           "notes": "State base rate. Average combined rate: 7%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "http://www.tax.ri.gov/"
         },
         {
           "code": "SC",
@@ -6175,7 +6175,7 @@
           "rate": 6.0,
           "combinedRate": 7.49,
           "notes": "State base rate. Average combined rate: 7.49%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://dor.sc.gov/"
         },
         {
           "code": "SD",
@@ -6183,7 +6183,7 @@
           "rate": 4.2,
           "combinedRate": 6.11,
           "notes": "State base rate. Average combined rate: 6.11%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://dor.sd.gov/individuals/taxes/sales-use-tax/"
         },
         {
           "code": "TN",
@@ -6191,7 +6191,7 @@
           "rate": 7.0,
           "combinedRate": 9.61,
           "notes": "State base rate. Average combined rate: 9.61%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.tn.gov/content/tn/revenue/taxes/sales-and-use-tax/due-dates-and-tax-rates.html"
         },
         {
           "code": "TX",
@@ -6199,7 +6199,7 @@
           "rate": 6.25,
           "combinedRate": 8.2,
           "notes": "State base rate. Average combined rate: 8.2%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://comptroller.texas.gov/"
         },
         {
           "code": "UT",
@@ -6207,7 +6207,7 @@
           "rate": 6.1,
           "combinedRate": 7.42,
           "notes": "State base rate. Average combined rate: 7.42%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.utah.gov/business/sales-tax/sales/rates/"
         },
         {
           "code": "VT",
@@ -6215,7 +6215,7 @@
           "rate": 6.0,
           "combinedRate": 6.43,
           "notes": "State base rate. Average combined rate: 6.43%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.vermont.gov/"
         },
         {
           "code": "VA",
@@ -6223,7 +6223,7 @@
           "rate": 5.3,
           "combinedRate": 5.77,
           "notes": "State base rate. Average combined rate: 5.77%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.tax.virginia.gov/retail-sales-and-use-tax"
         },
         {
           "code": "WA",
@@ -6231,7 +6231,7 @@
           "rate": 6.5,
           "combinedRate": 9.57,
           "notes": "State base rate. Average combined rate: 9.57%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://dor.wa.gov/"
         },
         {
           "code": "WV",
@@ -6239,7 +6239,7 @@
           "rate": 6.0,
           "combinedRate": 6.6,
           "notes": "State base rate. Average combined rate: 6.6%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://tax.wv.gov/Pages/default.aspx"
         },
         {
           "code": "WI",
@@ -6247,7 +6247,7 @@
           "rate": 5.0,
           "combinedRate": 5.72,
           "notes": "State base rate. Average combined rate: 5.72%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "https://www.revenue.wi.gov/"
         },
         {
           "code": "WY",
@@ -6255,15 +6255,15 @@
           "rate": 4.0,
           "combinedRate": 5.39,
           "notes": "State base rate. Average combined rate: 5.39%.",
-          "sourceURL": "https://dollarcalcs.com/developers"
+          "sourceURL": "http://revenue.wyo.gov/"
         }
       ],
       "defaultRegionCode": "CA",
       "regionLabel": "State",
       "effectiveFrom": "2026-07-01",
-      "lastVerified": "2026-07-01",
-      "sourceName": "DollarCalcs state rates",
-      "sourceURL": "https://dollarcalcs.com/developers"
+      "lastVerified": "2026-09-10",
+      "sourceName": "ReceiptEdit state rates",
+      "sourceURL": "https://receiptedit.com/developers"
     },
     {
       "name": "Uruguay",
