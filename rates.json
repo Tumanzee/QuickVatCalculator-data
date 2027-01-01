@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:10:29Z",
+  "generatedAt": "2027-01-01T15:41:40Z",
   "sources": [
     {
       "name": "VATEstimator",
       "url": "https://vatestimator.com/vat-rates",
       "license": "free to use with attribution",
-      "updatedAt": "2026-11-27"
+      "updatedAt": "2026-12-01"
     },
     {
       "name": "ReceiptEdit",
@@ -2832,11 +2832,10 @@
       "currencySymbol": "KZT",
       "standardRate": 16.0,
       "reducedRates": [
-        5.0,
         10.0
       ],
       "zeroRate": false,
-      "notes": "Reduced: 5% / 10%",
+      "notes": "Reduced: 10%",
       "taxType": "VAT",
       "rateDetails": [
         {
@@ -2846,13 +2845,7 @@
           "role": "standard"
         },
         {
-          "label": "Eligible medicines and medical services (2026)",
-          "rate": 5.0,
-          "taxType": "VAT",
-          "role": "additional"
-        },
-        {
-          "label": "Domestic periodicals",
+          "label": "Domestic periodicals / qualifying healthcare",
           "rate": 10.0,
           "taxType": "VAT",
           "role": "additional"
@@ -4415,10 +4408,10 @@
       "currencySymbol": "PEN",
       "standardRate": 18.0,
       "reducedRates": [
-        10.5
+        15.0
       ],
       "zeroRate": false,
-      "notes": "Reduced: 10.5%",
+      "notes": "Reduced: 15%",
       "taxType": "VAT",
       "rateDetails": [
         {
@@ -4428,8 +4421,8 @@
           "role": "standard"
         },
         {
-          "label": "Eligible MYPE (2026)",
-          "rate": 10.5,
+          "label": "Eligible MYPE (2027)",
+          "rate": 15.0,
           "taxType": "VAT",
           "role": "additional"
         }
@@ -5393,7 +5386,7 @@
       "flag": "🇹🇯",
       "currencyCode": "TJS",
       "currencySymbol": "TJS",
-      "standardRate": 14.0,
+      "standardRate": 13.0,
       "reducedRates": [],
       "zeroRate": false,
       "notes": "VAT standard rate",
@@ -5401,7 +5394,7 @@
       "rateDetails": [
         {
           "label": "Standard",
-          "rate": 14.0,
+          "rate": 13.0,
           "taxType": "VAT",
           "role": "standard"
         }
@@ -5409,10 +5402,10 @@
       "regions": [],
       "defaultRegionCode": null,
       "regionLabel": null,
-      "effectiveFrom": "2024-01-01",
-      "lastVerified": "2026-11-05",
+      "effectiveFrom": "2027-01-01",
+      "lastVerified": "2026-12-01",
       "sourceName": "Tax Committee of Tajikistan",
-      "sourceURL": "https://www.andoz.tj/docs/kodex/KodeksiNavTahrir2021_EN.pdf"
+      "sourceURL": "https://andoz.tj/docs/kodex/Kodex_14_05_2025_Nav_ENG_en.pdf"
     },
     {
       "name": "Tanzania",
@@ -6374,11 +6367,10 @@
       "currencySymbol": "₫",
       "standardRate": 10.0,
       "reducedRates": [
-        5.0,
-        8.0
+        5.0
       ],
       "zeroRate": false,
-      "notes": "Reduced: 5% / 8%",
+      "notes": "Reduced: 5%",
       "taxType": "VAT",
       "rateDetails": [
         {
@@ -6386,12 +6378,6 @@
           "rate": 10.0,
           "taxType": "VAT",
           "role": "standard"
-        },
-        {
-          "label": "Reduced",
-          "rate": 8.0,
-          "taxType": "VAT",
-          "role": "additional"
         },
         {
           "label": "Reduced",
@@ -6404,9 +6390,9 @@
       "defaultRegionCode": null,
       "regionLabel": null,
       "effectiveFrom": null,
-      "lastVerified": "2026-10-08",
+      "lastVerified": "2026-12-01",
       "sourceName": "Government of Vietnam",
-      "sourceURL": "https://xaydungchinhsach.chinhphu.vn/thong-qua-nghi-quyet-cua-quoc-hoi-ve-giam-thue-gia-tri-gia-tang-119250617102022144.htm"
+      "sourceURL": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-204-2025-qh15-ve-giam-thue-gia-tri-gia-tang-119250628082120511.htm"
     },
     {
       "name": "Zambia",
